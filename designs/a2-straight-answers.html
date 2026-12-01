@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Burton Beavan: Straight Answers (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,600&family=Noto+Sans:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#333;--soft:#6b6b6b;--line:#e2dfe8;--paper:#fff;--wash:#f4f2f8;--green:#532a90;--green2:#4e427b;--leaf:#4f9e4d;--pad:clamp(20px,4vw,48px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 18px/1.6 "Noto Sans","Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:var(--pad)}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;font-weight:700;letter-spacing:-.015em;line-height:1.08}
+.dots{display:inline-flex;gap:7px;vertical-align:middle}.dots i{width:13px;height:13px;border-radius:50%;background:#532a90}.dots i:nth-child(2){background:#4f9e4d}.dots i:nth-child(3){background:#999}
+
+.mono{font-family:"Noto Serif",Georgia,serif}
+.q{font:600 13px/1 "Noto Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+.q:before{content:"Q";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--leaf);color:#fff;font-size:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:4px;background:var(--green);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:hover{background:var(--green2)}
+.btn.line{background:transparent;color:var(--green);box-shadow:inset 0 0 0 1.5px var(--green)}
+.btn.line:hover{background:var(--green);color:#fff}
+
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.94);z-index:10}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.mark{font-weight:600;font-size:21px;letter-spacing:-.02em;text-decoration:none}
+.mark span{color:var(--green)}
+.top nav{margin-left:auto;display:flex;gap:26px;font-size:16px;font-weight:500}
+.top nav a{text-decoration:none;color:var(--soft)}
+.top nav a:hover{color:var(--ink)}
+.top .tel{font:700 18px/1 "Noto Serif",serif;text-decoration:none}
+
+.hero{padding:clamp(56px,10vh,120px) 0 clamp(48px,8vh,96px)}
+.hero h1{font-size:clamp(38px,5.4vw,72px);max-width:19ch}
+.hero .band{margin-top:48px;border:8px solid #ebebeb}
+.hero .band img{display:block;width:100%;height:clamp(180px,26vw,330px);object-fit:cover}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--green)}
+.hero .row{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-top:36px}
+.hero p{font-size:21px;max-width:40ch;color:var(--soft)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+
+.qa{border-top:1px solid var(--line);padding:clamp(56px,9vh,104px) 0}
+.qa .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.qa h2{font-size:clamp(32px,4.4vw,56px);max-width:14ch}
+.qa .a>p{font-size:20px;max-width:46ch;margin-bottom:22px}
+.qa.wash{background:var(--wash)}
+
+.prices{border-top:1.5px solid var(--ink)}
+.prices div{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.prices b{font:700 clamp(22px,2.6vw,30px)/1 "Noto Serif",serif;white-space:nowrap;color:var(--green)}
+.prices span{font-weight:500}
+.prices small{display:block;color:var(--soft);font-size:15px;font-weight:400}
+.fine{font-size:15px;color:var(--soft);margin-top:14px;max-width:52ch}
+
+.promise{font:italic 600 clamp(24px,3.2vw,38px)/1.25 "Noto Serif",serif;max-width:22ch;border-left:5px solid var(--leaf);padding-left:24px;color:var(--green2)}
+
+.doors{display:grid;gap:12px}
+.door{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:24px 26px;border-radius:10px;background:#fff;border:1px solid var(--line);text-decoration:none}
+.door:hover{border-color:var(--green)}
+.door h3{font-size:26px;margin-bottom:4px}
+.door p{color:var(--soft);font-size:17px}
+.door i{font-style:normal;font-size:24px;color:var(--leaf)}
+
+.quotes{display:grid;gap:26px}
+.quotes blockquote{font:italic 600 23px/1.35 "Noto Serif",serif;max-width:28ch}
+.quotes cite{display:block;font-style:normal;font-size:15px;font-weight:400;color:var(--soft);margin-top:10px;letter-spacing:0}
+
+.svc{columns:2;column-gap:40px;list-style:none;padding:0;border-top:1.5px solid var(--ink)}
+.svc li{padding:14px 0;border-bottom:1px solid var(--line);break-inside:avoid;font-weight:500}
+
+.end{background:var(--green2);color:#fff;padding:clamp(64px,10vh,120px) 0}
+.end h2{font-size:clamp(40px,6.4vw,92px);max-width:13ch}
+.end .row{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px;border-top:1px solid rgba(255,255,255,.25);padding-top:24px}
+.end .mono{font:600 13px/1 "Noto Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c9c2e0;margin-bottom:8px}
+.end a,.end address{font-style:normal;font-size:22px;font-weight:500;text-decoration:none;line-height:1.35}
+.end a:hover{color:#c0e0bf}
+footer{background:var(--green2);color:#c9c2e0;font-size:14px;padding:0 0 40px}
+footer p{border-top:1px solid rgba(255,255,255,.25);padding-top:20px;max-width:90ch}
+
+@media (max-width:900px){
+  .top nav{display:none}.top .tel{margin-left:auto}
+  .hero .row,.qa .wrap{grid-template-columns:1fr;gap:26px}
+  .hero .acts{justify-content:flex-start}
+  .end .row{grid-template-columns:1fr}
+}
+@media (max-width:560px){body{font-size:17px}.svc{columns:1}.door{padding:20px}.quotes blockquote{font-size:21px}.end a,.end address{font-size:19px}}
+@media (max-width:560px){.mark img{height:auto!important;width:46vw!important;max-width:200px}}
+
+.ppl{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;list-style:none;padding:0;margin:0}
+.ppl li{text-align:center;min-width:0}
+.ppl img,.said img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.ppl b{display:block;margin-top:10px;font-weight:600}
+.ppl small{display:block;color:var(--soft);font-size:14px;line-height:1.3}
+.said{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.said div{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(0,0,0,.12)}
+.said p{font-size:17px;font-weight:500;line-height:1.35;margin:0;max-width:none}
+.said small{display:block;font-weight:400;font-size:14px;color:var(--soft);margin-top:4px}
+@media (max-width:900px){.ppl{grid-template-columns:repeat(4,1fr)}.said{grid-template-columns:1fr}}
+@media (max-width:560px){.ppl{grid-template-columns:repeat(3,1fr);gap:10px}.ppl small{font-size:12px}.said div{grid-template-columns:60px 1fr}}
+</style>
+</head>
+<body>
+<div style="background:#17201B;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:9px 20px;position:relative;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;z-index:2147483000"><span style="display:inline-flex;align-items:center;gap:8px"><svg style="height:12px;width:auto;color:#fff" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg> Design idea by Pete Owen Design. Not the live Burton Beavan website.</span><a href="../index.html" style="color:#fff;font-weight:700">Back to the start</a></div>
+
+<div class="top"><div class="wrap">
+  <a class="mark" href="#top" style="display:block"><img src="files/logo.jpg" alt="Burton Beavan" style="height:26px;width:auto;display:block"><span style="display:block;font:400 11px/1 'Noto Sans',sans-serif;letter-spacing:.06em;color:#777;margin-top:5px">Chartered Certified Accountants</span></a>
+  <nav><a href="#cost">What it costs</a><a href="#team">The team</a><a href="#promise">Our promise</a><a href="#who">Who we help</a><a href="#services">Services</a></nav>
+  <a class="tel" href="tel:01606333900">01606 333900</a>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+  <h1 style="margin-top:18px">Straight answers. <em>Unusual for an accountant, we know.</em></h1>
+  <div class="row">
+    <p>Chartered Certified Accountants in Northwich since 1987. We believe in the power of simplicity: tax and accounts should not be complex, boring or an afterthought.</p>
+    <div class="acts"><a class="btn" href="#end">Come in for a chat</a><a class="btn line" href="#cost">See what it costs</a></div>
+  </div>
+  <div style="margin-top:48px"><ul class="ppl"><li><img src="files/gareth.jpg" alt="Gareth, managing director at Burton Beavan" width="300" height="300"><b>Gareth</b><small>Managing director</small></li><li><img src="files/tim.jpg" alt="Tim, director and founder at Burton Beavan" width="300" height="300"><b>Tim</b><small>Director and founder</small></li><li><img src="files/kel.jpg" alt="Kel, management consultant at Burton Beavan" width="300" height="300"><b>Kel</b><small>Management consultant</small></li><li><img src="files/neil.jpg" alt="Neil, accountant at Burton Beavan" width="300" height="300"><b>Neil</b><small>Accountant</small></li><li><img src="files/elaine.jpg" alt="Elaine, payroll manager at Burton Beavan" width="300" height="300"><b>Elaine</b><small>Payroll manager</small></li><li><img src="files/daniel.jpg" alt="Daniel, accountant at Burton Beavan" width="300" height="300"><b>Daniel</b><small>Accountant</small></li><li><img src="files/anna.jpg" alt="Anna, bookkeeper at Burton Beavan" width="300" height="300"><b>Anna</b><small>Bookkeeper</small></li></ul></div>
+</div></header>
+
+<section class="qa" id="cost"><div class="wrap">
+  <div><p class="q">How much will my accounts cost?</p><h2>You asked a straight question.</h2></div>
+  <div class="a">
+    <p>So here is a straight answer. These are guide prices for a straightforward job. What you need may be more involved, and we will tell you so.</p>
+    <div class="prices">
+      <div><span>A straightforward tax return<small>Self assessment</small></span><b>£150 to £200</b></div>
+      <div><span>Sole trader accounts<small>Simple accounts</small></span><b>£500 to £600</b></div>
+      <div><span>Limited company accounts<small>Year end accounts</small></span><b>£800 to £1,000</b></div>
+      <div><span>A first meeting<small>Anytime, anywhere, without obligation</small></span><b>Free</b></div>
+    </div>
+    <p class="fine">All plus VAT. Guide prices as shown on the current website, to be confirmed.</p>
+  </div>
+</div></section>
+
+<section class="qa wash" id="team"><div class="wrap" style="display:block">
+  <p class="q">Who will I actually be talking to?</p><h2 style="max-width:20ch;margin-bottom:28px">One of these seven. In their own words.</h2>
+  <div class="said"><div><img src="files/gareth.jpg" alt="Gareth, managing director at Burton Beavan" width="300" height="300"><p>"I have done pretty much every job in the office at some point during my career."<small>Gareth, managing director</small></p></div><div><img src="files/tim.jpg" alt="Tim, director and founder at Burton Beavan" width="300" height="300"><p>"I, along with Mark Beavan, founded the firm on 1st January 1987. Actually it was the 2nd."<small>Tim, director and founder</small></p></div><div><img src="files/kel.jpg" alt="Kel, management consultant at Burton Beavan" width="300" height="300"><p>"I do the things for them that they can provide to you."<small>Kel, management consultant</small></p></div><div><img src="files/neil.jpg" alt="Neil, accountant at Burton Beavan" width="300" height="300"><p>"My role allows me to deal with a range of clients, from sole traders to limited companies."<small>Neil, accountant</small></p></div><div><img src="files/elaine.jpg" alt="Elaine, payroll manager at Burton Beavan" width="300" height="300"><p>"I enjoy speaking with clients on a regular basis."<small>Elaine, payroll manager</small></p></div><div><img src="files/daniel.jpg" alt="Daniel, accountant at Burton Beavan" width="300" height="300"><p>"Since joining the company I have learnt so much."<small>Daniel, accountant</small></p></div><div><img src="files/anna.jpg" alt="Anna, bookkeeper at Burton Beavan" width="300" height="300"><p>"Bookkeeping, accounts preparation and the occasional brew round!"<small>Anna, bookkeeper</small></p></div></div>
+</div></section>
+
+<section class="qa" id="promise"><div class="wrap">
+  <div><p class="q">What if I am not happy?</p><h2>Then you decide the bill.</h2></div>
+  <div class="a">
+    <p class="promise">If you do not feel we have upheld our commitment, you only pay us what you believe our service is worth.</p>
+    <p style="margin-top:26px;color:var(--soft)">That is our company promise. It sits behind seven values every member of staff is held to, starting with the first: exceed expectations.</p>
+  </div>
+</div></section>
+
+<section class="qa wash" id="who"><div class="wrap">
+  <div><p class="q">Is this for a business like mine?</p><h2>Which one are you?</h2></div>
+  <div class="a">
+    <div class="doors">
+      <a class="door" href="#" data-nb><div><h3>A growing business</h3><p>Get the numbers you need. Management accounting, and a finance director when you want one.</p></div><i>&rarr;</i></a>
+      <a class="door" href="#" data-nb><div><h3>A limited company contractor</h3><p>A total peace of mind service, looked after by a senior partner and a dedicated manager.</p></div><i>&rarr;</i></a>
+      <a class="door" href="#" data-nb><div><h3>A tech start-up</h3><p>Work with someone who wants to change the world too.</p></div><i>&rarr;</i></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="qa"><div class="wrap">
+  <div><p class="q">Will I understand what you tell me?</p><h2>Ask the people we work for.</h2></div>
+  <div class="a quotes">
+    <blockquote>"You can pick up the phone and speak to someone who will talk to you in general layman's terms."<cite>Mark Llewellyn, MD at HL Healthcare Ltd</cite></blockquote>
+    <blockquote>"Openness, honesty and trustworthiness. They're in the business for the long-term."<cite>Mike Hanrahan, MD at Maid2Clean</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="qa wash" id="services"><div class="wrap">
+  <div><p class="q">What do you actually do?</p><h2>Everything with a number in it.</h2></div>
+  <div class="a">
+    <ul class="svc">
+      <li>Management accounting for growth</li><li>Tax planning</li><li>Tax investigations</li><li>Accounts preparation</li><li>Bookkeeping and VAT returns</li><li>Payroll</li><li>Self assessment and tax returns</li><li>Accounting for contractors</li><li>Tech start-ups</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="end" id="end"><div class="wrap">
+  <h2>Got a question of your own?</h2>
+  <div class="row">
+    <div><p class="mono">Call</p><a href="tel:01606333900">01606 333900</a></div>
+    <div><p class="mono">Email</p><a href="mailto:hello@burtonbeavan.co.uk">hello@burtonbeavan.co.uk</a></div>
+    <div><p class="mono">Come in</p><address>112-114 Witton Street<br>Northwich CW9 5NW</address></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><p>Design idea by Pete Owen Design. Not the live Burton Beavan website. The logo, colours, photograph, wording, prices and client quotes are from the current site, parts of which date from 2012 to 2018, so they would be confirmed before anything went live.</p></div></footer>
+<script>[].forEach.call(document.querySelectorAll("[data-nb]"),function(a){a.addEventListener("click",function(e){e.preventDefault();alert("This page is not built in the concept. Only the homepage is.")})});</script>
+</body>
+</html>
